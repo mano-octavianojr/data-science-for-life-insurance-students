@@ -1,20 +1,21 @@
-// Set published to true and supply a URL when a week's slides are ready.
+// Public release ends at Week 4: Data acquisition and understanding.
+// Keep later decks out of the student export until approved for release.
 // Only files inside docs/ are deployed by the GitHub Pages workflow.
 const courseWeeks = [
   { week: 1, topic: 'Course orientation, assessment, and logistics', slideUrl: 'slides/week-1.pdf', published: true },
   { week: 2, topic: 'Business understanding and requirements', slideUrl: 'slides/week-2.pdf', published: true },
-  { week: 3, topic: 'Data acquisition and understanding', slideUrl: 'slides/week-3.pdf', published: true },
-  { week: 4, topic: 'Data preparation and quality', slideUrl: null, published: false },
-  { week: 5, topic: 'Retention performance', slideUrl: null, published: false },
-  { week: 6, topic: 'Early warning signals and stakeholder review', slideUrl: null, published: false },
-  { week: 7, topic: 'Baseline and simple modeling', slideUrl: null, published: false },
-  { week: 8, topic: 'Technical and business evaluation', slideUrl: null, published: false },
-  { week: 9, topic: 'Communication, delivery, and monitoring', slideUrl: null, published: false },
-  { week: 10, topic: 'Stakeholder acceptance and reflection', slideUrl: null, published: false },
-  { week: 11, topic: 'Project finalization', slideUrl: null, published: false },
+  { week: 3, topic: 'Business understanding and requirements (continued)', slideUrl: 'slides/week-3.pdf', published: true },
+  { week: 4, topic: 'Data acquisition and understanding', slideUrl: 'slides/week-4.pdf', published: true },
+  { week: 5, topic: 'Data preparation and quality', slideUrl: null, published: false },
+  { week: 6, topic: 'Retention performance', slideUrl: null, published: false },
+  { week: 7, topic: 'Early warning signals and stakeholder review', slideUrl: null, published: false },
+  { week: 8, topic: 'Baseline and simple modeling', slideUrl: null, published: false },
+  { week: 9, topic: 'Technical and business evaluation', slideUrl: null, published: false },
+  { week: 10, topic: 'Communication, delivery, and monitoring', slideUrl: null, published: false },
+  { week: 11, topic: 'Stakeholder acceptance and reflection', slideUrl: null, published: false },
   { week: 12, topic: 'Project finalization', slideUrl: null, published: false },
   { week: 13, topic: 'Project finalization', slideUrl: null, published: false },
-  { week: 13.5, topic: 'Project finalization and submission', slideUrl: null, published: false },
+  { week: 13.5, topic: 'Final submission', slideUrl: null, published: false },
 ];
 
 const rows = courseWeeks.map(({ week, topic, slideUrl, published }) => {

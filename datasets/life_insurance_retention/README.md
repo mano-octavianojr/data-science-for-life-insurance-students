@@ -64,7 +64,7 @@ A **lapse** ends coverage for nonpayment under the simulation rules. **Reinstate
 
 ## Irregularities to investigate
 
-Keep the raw files as your evidence. Prepare separate cleaned files or reproducible tables in your notebook. In Week 4, log each quality issue, its evidence, the affected rows, the rule applied and any effect on analysis.
+Keep the raw files as your evidence. Prepare separate cleaned files or reproducible tables in your notebook. In Week 5, log each quality issue, its evidence, the affected rows, the rule applied and any effect on analysis.
 
 | What you may see | What to check or document |
 |---|---|
@@ -104,12 +104,12 @@ T001 is the fictional monthly term policy used in the slides. Its premium is **5
 
 | Course stage | How to use the files |
 |---|---|
-| **Week 3 · Data understanding** | Confirm file contents, row units, field types, keys, observation dates and gaps. Trace one policy across the four files. |
-| **Week 4 · Data quality** | Check formatting, duplicates, missingness, event order and contract conflicts. Use the cleaned event history to rebuild coverage and assign outcomes. |
-| **Week 5 · Retention** | Define a starting cohort and end date. Count policy retention by contract, customer retention by customer, and scheduled-premium retention from starting installment premiums and frequencies. Document denominators and keep cash receipts separate. |
-| **Week 6 · Early signals** | Measure payment and service history available at cutoff. Keep earlier misses, current overdue bills and contacts without recorded resolution as distinct measures. |
-| **Weeks 7–8 · Baseline and evaluation** | Compare a current-overdue rule and a simple classifier at the same monthly review capacity. Report eligibility, exclusions, precision, recall and warning lead time. |
-| **Weeks 9–10 · Recommendations** | Explain what staff could verify and how much time they have to help. A pilot measures the effect of offering support. The dataset supplies no contact permission, outreach assignments or measured intervention outcomes. |
+| **Week 4 · Data understanding** | Confirm file contents, row units, field types, keys, observation dates and gaps. Trace one policy across the four files. |
+| **Week 5 · Data quality** | Check formatting, duplicates, missingness, event order and contract conflicts. Use the cleaned event history to rebuild coverage and assign outcomes. |
+| **Week 6 · Retention** | Define a starting cohort and end date. Count policy retention by contract, customer retention by customer, and scheduled-premium retention from starting installment premiums and frequencies. Document denominators and keep cash receipts separate. |
+| **Week 7 · Early signals** | Measure payment and service history available at cutoff. Keep earlier misses, current overdue bills and contacts without recorded resolution as distinct measures. |
+| **Weeks 8–9 · Baseline and evaluation** | Compare a current-overdue rule and a simple classifier at the same monthly review capacity. Report eligibility, exclusions, precision, recall and warning lead time. |
+| **Weeks 10–11 · Recommendations** | Explain what staff could verify and how much time they have to help. A pilot measures the effect of offering support. The dataset supplies no contact permission, outreach assignments or measured intervention outcomes. |
 
 ### Preparing a scoring snapshot
 
