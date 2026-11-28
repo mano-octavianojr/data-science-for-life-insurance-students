@@ -1,4 +1,4 @@
-// Public release ends at Week 4: Data acquisition and understanding.
+// Public release ends at Week 5: Data preparation and quality.
 // Keep later decks out of the student export until approved for release.
 // Only files inside docs/ are deployed by the GitHub Pages workflow.
 const courseWeeks = [
@@ -6,7 +6,7 @@ const courseWeeks = [
   { week: 2, topic: 'Business understanding and requirements', slideUrl: 'slides/week-2.pdf', published: true },
   { week: 3, topic: 'Business understanding and requirements (continued)', slideUrl: 'slides/week-3.pdf', published: true },
   { week: 4, topic: 'Data acquisition and understanding', slideUrl: 'slides/week-4.pdf', published: true },
-  { week: 5, topic: 'Data preparation and quality', slideUrl: null, published: false },
+  { week: 5, topic: 'Data preparation and quality', slideUrl: 'slides/week-5.pdf', published: true },
   { week: 6, topic: 'Retention performance', slideUrl: null, published: false },
   { week: 7, topic: 'Early warning signals and stakeholder review', slideUrl: null, published: false },
   { week: 8, topic: 'Baseline and simple modeling', slideUrl: null, published: false },

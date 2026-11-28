@@ -8,11 +8,12 @@
 - [Week 2 slides (PDF)](docs/slides/week-2.pdf)
 - [Week 3 slides (PDF)](docs/slides/week-3.pdf)
 - [Week 4: Data acquisition and understanding slides (PDF)](docs/slides/week-4.pdf)
+- [Week 5: Data preparation and quality slides (PDF)](docs/slides/week-5.pdf)
 - [Download the teaching dataset (ZIP)](docs/downloads/life-insurance-retention.zip)
 - [Dataset files and data dictionary](datasets/life_insurance_retention/)
 
-Slides are available through Week 4: Data acquisition and understanding.
-Weeks 5 onward will be released during the course. Unreleased slide sources,
+Slides are available through Week 5: Data preparation and quality.
+Weeks 6 onward will be released during the course. Unreleased slide sources,
 handouts, and PDFs are not included in this repository or its Git history.
 
 The website publishes from `main`, folder `/docs`, using GitHub Pages.
