@@ -1,4 +1,5 @@
-// Public release ends at Week 6: Retention performance.
+// Public release ends at Week 7: Retention performance.
+// Weeks 5–6 share a deck; Week 7 retains its existing week-6.pdf asset URL.
 // Keep later decks out of the student export until approved for release.
 // Only files inside docs/ are deployed by the GitHub Pages workflow.
 const courseWeeks = [
@@ -7,13 +8,13 @@ const courseWeeks = [
   { week: 3, topic: 'Business understanding and requirements (continued)', slideUrl: 'slides/week-3.pdf', published: true },
   { week: 4, topic: 'Data acquisition and understanding', slideUrl: 'slides/week-4.pdf', published: true },
   { week: 5, topic: 'Data preparation and quality', slideUrl: 'slides/week-5.pdf', published: true },
-  { week: 6, topic: 'Retention performance', slideUrl: 'slides/week-6.pdf', published: true },
-  { week: 7, topic: 'Early warning signals and stakeholder review', slideUrl: null, published: false },
-  { week: 8, topic: 'Baseline and simple modeling', slideUrl: null, published: false },
-  { week: 9, topic: 'Technical and business evaluation', slideUrl: null, published: false },
-  { week: 10, topic: 'Communication, delivery, and monitoring', slideUrl: null, published: false },
-  { week: 11, topic: 'Stakeholder acceptance and reflection', slideUrl: null, published: false },
-  { week: 12, topic: 'Project finalization', slideUrl: null, published: false },
+  { week: 6, topic: 'Data preparation and quality (continued)', slideUrl: 'slides/week-5.pdf', published: true },
+  { week: 7, topic: 'Retention performance', slideUrl: 'slides/week-6.pdf', published: true },
+  { week: 8, topic: 'Early warning signals and stakeholder review', slideUrl: null, published: false },
+  { week: 9, topic: 'Baseline and simple modeling', slideUrl: null, published: false },
+  { week: 10, topic: 'Technical and business evaluation', slideUrl: null, published: false },
+  { week: 11, topic: 'Communication, delivery, and monitoring', slideUrl: null, published: false },
+  { week: 12, topic: 'Stakeholder acceptance and reflection', slideUrl: null, published: false },
   { week: 13, topic: 'Project finalization', slideUrl: null, published: false },
   { week: 13.5, topic: 'Final submission', slideUrl: null, published: false },
 ];
@@ -46,5 +47,5 @@ const rows = courseWeeks.map(({ week, topic, slideUrl, published }) => {
 document.getElementById('schedule').replaceChildren(...rows);
 const released = rows.filter(row => row.querySelector('a')).length;
 document.querySelector('.release-note').textContent = released
-  ? `${released} of ${courseWeeks.length} slide sets available`
+  ? `Slides available for ${released} of ${courseWeeks.length} weeks`
   : 'Slides are currently hidden';
