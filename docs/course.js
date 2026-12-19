@@ -1,4 +1,4 @@
-// Public release ends at Week 7: Retention performance.
+// Public release ends at Week 12: Stakeholder acceptance and reflection.
 // Weeks 5–6 share a deck; Week 7 retains its existing week-6.pdf asset URL.
 // Keep later decks out of the student export until approved for release.
 // Only files inside docs/ are deployed by the GitHub Pages workflow.
@@ -10,11 +10,11 @@ const courseWeeks = [
   { week: 5, topic: 'Data preparation and quality', slideUrl: 'slides/week-5.pdf', published: true },
   { week: 6, topic: 'Data preparation and quality (continued)', slideUrl: 'slides/week-5.pdf', published: true },
   { week: 7, topic: 'Retention performance', slideUrl: 'slides/week-6.pdf', published: true },
-  { week: 8, topic: 'Early warning signals and stakeholder review', slideUrl: null, published: false },
-  { week: 9, topic: 'Baseline and simple modeling', slideUrl: null, published: false },
-  { week: 10, topic: 'Technical and business evaluation', slideUrl: null, published: false },
-  { week: 11, topic: 'Communication, delivery, and monitoring', slideUrl: null, published: false },
-  { week: 12, topic: 'Stakeholder acceptance and reflection', slideUrl: null, published: false },
+  { week: 8, topic: 'Early warning signals and stakeholder review', slideUrl: 'slides/week-7.pdf', published: true },
+  { week: 9, topic: 'Baseline and simple modeling', slideUrl: 'slides/week-8.pdf', published: true },
+  { week: 10, topic: 'Technical and business evaluation', slideUrl: 'slides/week-9.pdf', published: true },
+  { week: 11, topic: 'Communication, delivery, and monitoring', slideUrl: 'slides/week-10.pdf', published: true },
+  { week: 12, topic: 'Stakeholder acceptance and reflection', slideUrl: 'slides/week-11.pdf', published: true },
   { week: 13, topic: 'Project finalization', slideUrl: null, published: false },
   { week: 13.5, topic: 'Final submission', slideUrl: null, published: false },
 ];
